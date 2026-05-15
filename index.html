@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Music</title>
+  <!-- Icon -->
+  <link rel="icon" href="Assets/Logo/PNG/Icon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pb-station">
+    <div class="pb-splash" id="splash">
+      <div class="title">
+        <div class="pb-logo">Festival <br><span>ICEMAN</span></div>
+        <div class="pb-tagline">Live radio. No interruptions.</div>
+        <div class="logo-img"><img src="Assets/Logo/PNG/logo-colour.png" alt=""></div>
+      </div>
+      <button class="pb-enter" onclick="enterLive()">Enter Live</button>
+    </div>
+
+    <div class="main">
+      <div class="pb-player" id="player">
+        <div class="pb-header">
+          <img src="Assets/Logo/PNG/logo-colour.png" class="pb-brand" style="width: 50px; height: auto;">
+          <div class="pb-live">
+            <div class="pb-dot"></div>
+            <span class="pb-live-txt">LIVE</span>
+          </div>
+        </div>
+  
+        <div class="pb-art-wrap">
+          <img class="pb-art" id="art" ">
+        </div>
+  
+        <div class="pb-meta">
+          <div class="pb-song" id="songName">Loading...</div>
+          <div class="pb-artist" id="artistName"></div>
+          <div class="pb-album" id="albumName"></div>
+        </div>
+  
+        <div class="pb-socials" id="socials"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="pb-progress-wrap">
+        <div class="pb-progress-bar">
+          <div class="pb-progress-fill" id="prog"></div>
+        </div>
+        <div class="pb-time">
+          <span id="elapsed">0:00</span><span id="duration">3:45</span>
+        </div>
+      </div>
+
+      <div class="pb-footer">
+        <div>No skips. No controls. Just vibes.</div>
+        <div class="pb-next-badge" id="nextBadge">Up next: loading...</div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
+
+
